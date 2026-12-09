@@ -1,0 +1,14 @@
+{
+  "id": "0b44067189",
+  "name": "cup",
+  "created": "2026-12-08T21:13:09.975625",
+  "object_samples": [
+    "product_0.png",
+    "product_1.png"
+  ],
+  "object_width": 197,
+  "object_height": 250,
+  "object_match_percent": 49.0,
+  "ng_match_percent": 60.0,
+  "ng_regions": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "e7c096cd90",
+  "name": "usb",
+  "created": "2026-12-08T18:08:34.110844",
+  "obj_match_threshold": 0.75,
+  "obj_fuzzy_low": 0.4,
+  "obj_fuzzy_high": 0.8,
+  "obj_required_score": 0.5,
+  "use_histogram_check": true,
+  "histogram_bins": 32,
+  "histogram_threshold": 0.35,
+  "use_edge_check": true,
+  "edge_threshold_low": 50,
+  "edge_threshold_high": 150,
+  "min_contour_area": 50,
+  "blur_kernel": 3,
+  "ng_verdict_threshold": 0.55,
+  "require_appearance_ok": true,
+  "object_image_file": "object.png",
+  "object_width": 99,
+  "object_height": 85,
+  "ng_regions": [
+    {
+      "id": "988f1c34",
+      "ng_type": "Metal",
+      "rel_x": -0.40404040404040403,
+      "rel_y": -3.388235294117647,
+      "rel_width": 1.9898989898989898,
+      "rel_height": 4.576470588235294,
+      "match_threshold": 0.55,
+      "fuzzy_low": 0.4,
+      "fuzzy_high": 0.75,
+      "ng_weight": 1.0,
+      "enabled": true,
+      "image_file": "ng_988f1c34.png"
+    }
+  ]
+}
