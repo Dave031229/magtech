@@ -25,7 +25,7 @@ class NgRegion:
 
     def to_dict(self): return self.__dict__
 
-    @classmethod
+    @classmethod;
     def from_dict(cls, d):
         o = cls()
         for k, v in d.items(): setattr(o, k, v)
